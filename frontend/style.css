@@ -1,0 +1,10 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f4f5f7; margin: 0; padding: 40px; }
+.card { background: white; max-width: 420px; margin: 0 auto; padding: 30px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+input, select, textarea { width: 100%; padding: 8px; margin: 6px 0 14px; border: 1px solid #ccc; border-radius: 4px; }
+button { background: #2563eb; color: white; border: none; padding: 10px 16px; border-radius: 4px; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+.acuerdo { background: white; padding: 16px; margin-bottom: 12px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+.estado { font-weight: bold; }
+.error { color: #dc2626; margin-bottom: 10px; }
+.top-bar { max-width: 700px; margin: 0 auto 20px; display: flex; justify-content: space-between; align-items: center; }
